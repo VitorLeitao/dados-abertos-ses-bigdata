@@ -220,7 +220,7 @@ A seção 8 envia o mesmo conteúdo da seção 7 para o data mart `teste_ses_v1`
 - Confere que `num_linha` vai de 1 a N em cada arquivo, que o JSON é válido e que as colunas batem com o cabeçalho.
 - Compara hash e conteúdo de cada arquivo com o zip, remontando o CSV original.
 
-**Consulta:** `consultar_dados(nome_conjunto, filtro=None, limite=None)` aceita a cláusula WHERE em `filtro`. O notebook de validação tem três formas prontas: o tabelão (fato com as três dimensões), `remontar(id_arquivo)` e `consultar(categoria=, mes=, sigla=, nome_unidade=)`, que abre o JSON em colunas.
+**Consulta:** `consultar_dados(nome_conjunto, filtro=None, limite=None)` aceita a cláusula WHERE em `filtro`. O notebook de validação tem três formas prontas: o tabelão (fato com as três dimensões), `remontar(id_arquivo)` e `consultar(categoria=, mes=, sigla=, nome_unidade=)`, que abre o JSON em colunas. A última célula (4.4) recria um arquivo pelo nome (`NOME_ARQUIVO`), salva em `remontados/` em CP1252 com `;` e confere com o original encontrado nos zips de `data/`. A comparação é de colunas e valores: as colunas vazias e as linhas em branco do original não são recriadas.
 
 ```python
 arq = pype.consultar_dados("teste_ses_arquivo_v1", filtro="categoria = 'CONTRATOS'")
