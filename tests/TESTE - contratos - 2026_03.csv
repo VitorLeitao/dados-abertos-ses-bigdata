@@ -1,0 +1,9 @@
+CNPJ da Unidade de Saúde;Nome da Unidade Saúde;CNPJ do Fornecedor;Nome do Fornecedor;Objeto do Contrato;Data de Assinatura;Termino de Vigência ;Valor Total;Link para o contrato;;;;;;;;;;;;;
+00000000000100;HOSPITAL TESTE - C.G 000/2026;00000000000191;Fornecedor Teste Alfa Ltda;Fornecimento de água potável (TESTE);01/03/2026;28/02/2027;1.250,00;https://exemplo.invalido/teste/contrato_1.pdf;;;;;;;;;;;;;
+00000000000100;HOSPITAL TESTE - C.G 000/2026;00000000000272;Fornecedor Teste Beta S.A.;Serviço de internet banda larga (TESTE);05/03/2026;04/03/2027;3.480,50;https://exemplo.invalido/teste/contrato_2.pdf;;;;;;;;;;;;;
+00000000000100;HOSPITAL TESTE - C.G 000/2026;00000000000353;Fornecedor Teste Gama Eireli;Locação de ar-condicionado (TESTE);10/03/2026;09/09/2026;0,00;https://exemplo.invalido/teste/contrato_3.pdf;;;;;;;;;;;;;
+00000000000100;HOSPITAL TESTE - C.G 000/2026;00000000000434;Fornecedor Teste Delta Ltda;Manutenção de equipamentos médicos (TESTE);15/03/2026;14/03/2027;12.900,75;https://exemplo.invalido/teste/contrato_4.pdf;;;;;;;;;;;;;
+00000000000100;HOSPITAL TESTE - C.G 000/2026;00000000000515;Fornecedor Teste Épsilon ME;Serviço de limpeza hospitalar (TESTE);20/03/2026;19/03/2027;25.000,00;https://exemplo.invalido/teste/contrato_5.pdf;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;

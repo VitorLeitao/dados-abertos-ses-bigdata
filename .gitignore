@@ -1,0 +1,28 @@
+# Dados: nunca versionar (há dados pessoais nos CSVs de pessoal)
+data/
+*.zip
+*.parquet
+*.xlsx
+*.xls
+*.csv
+!tests/*.csv
+categorias_csv.csv
+remontados/
+
+# Credenciais
+token.json
+credentials.json
+conta_servico.json
+*.pem
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
